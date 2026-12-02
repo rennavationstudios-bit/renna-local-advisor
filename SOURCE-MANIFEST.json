@@ -444,7 +444,7 @@
     },
     {
       "path": ".gitattributes",
-      "sha256": "1e4b98ee42fd6c5b4b36197be1394917a6372d355727c9fd06aedd576f7a1990",
+      "sha256": "2ff6691bd928df177970a21042b9bd6680aed5e764c2d4245da828a4683065b3",
       "origin": "public helper line-ending and whitespace policy"
     }
   ]
